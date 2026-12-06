@@ -1,0 +1,4 @@
+service vendor.modem_voter /vendor/bin/modem_voter
+    class late_start
+    user system
+    group system

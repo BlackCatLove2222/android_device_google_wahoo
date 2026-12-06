@@ -1,0 +1,6 @@
+cc_binary {
+    name: "modem_voter",
+    vendor: true,
+    srcs: ["modem_voter.c"],
+    init_rc: ["modem_voter.rc"],
+}
